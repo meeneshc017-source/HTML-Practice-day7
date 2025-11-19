@@ -63,3 +63,4 @@ Today, I built three beautiful card components using pure HTML + CSS. 🎨✨
 - ➡ Start practicing component reusability
 
 ---
+please tell me where from you doing this and before this you ever tried gsoc . don't commit it.
